@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"optimisez_vos_lumieres"},{"l":"optimisez_vos_lumieres.Controleur"},{"l":"optimisez_vos_lumieres.Modele"},{"l":"optimisez_vos_lumieres.Vue"}];updateSearchResults();
